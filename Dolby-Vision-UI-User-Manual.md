@@ -10,7 +10,7 @@ Dolby Vision Section
         * Kodi menu presented in SDR from startup
         * if playing DV content or using VS10 upscale, then DV turned on during playback
     * **Off**
-        * DV Engine completely off - usage falls back to basic CE Kodi
+        * DV Engine completely off - usage falls back to CE Kodi without DV
 
 * **GUI max luminance in menus** (_Available if using Mode: On_)
     * Tune the maximum luminance of DV (or HDR if DV is set to Player Led (HDR)) in the Kodi menu
