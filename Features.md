@@ -15,6 +15,6 @@ Note: some of my work has been integrated into the CE mainline and therefore not
 * Detect Dual DV and HDR10+ content (Typically BluRay) - UI option to prefer HDR10+ in this scenario, the alternative HDR not being used is also exposed to skins.
 * Original HDR Source and in use / converted HDR both exposed to skins. 
 * Numerous other additional Video / Audio Metadata exposed to skins
-* AV change flag (with self 5 sec timer) - form skin OSD content flagging. 
+* AV change flag (with self 5 sec timer) - for skin OSD content flagging. 
 * Example skin to show usage and for those who like Estuary and want these extra details.
 
