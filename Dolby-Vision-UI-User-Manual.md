@@ -20,7 +20,7 @@ Dolby Vision Section
         * Display Led DV - generally considered the best version DV processing split between box and display
    * **Player Led (DV-LL)** (_Available if display supports DV-LL_)
         * Player Led DV - DV processing all done on box
-   * **Player Led (HDR)** (_Available if display support HDR PQ_)
+   * **Player Led (HDR)** (_Available if display supports HDR PQ_)
         * Player Led DV - DV processing all done on box, sent to display as HDR (Metadata change only actual pixel data is the same as DV-LL)
    * **VS10 Only**
 
