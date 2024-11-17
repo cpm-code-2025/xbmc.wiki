@@ -1,0 +1,19 @@
+Note: some of my work has been integrated into the CE mainline - and not detailed here.
+
+* UI wrapper for colorimetry flag preference
+* Enable Dolby VS10 Engine for DR upscale / downscale (Fully UI controlled) - mode in use exposed to skins.
+* SDR or DV (HDR) in Kodi menus (with luminance tuning)
+* DV on demand for DV content and VS10, HDR10+ conversion etc.
+* Inject or override a DV VSVDB (With inbuilt UI for calculating values)
+* Override HDR Static Metadata InfoFrame 
+* HDR10+ detection and exposure to skins
+* HDR10+ dynamic conversion to DV P8.1 (based on quitevoid's work and additional conversion method from doppingkoala)
+* Expose DV Metadata including realtime L1 levels to skins for information / diagnostics - general understanding
+* Dolby Atmos detection (MAT TrueHD and EAC3) and exposure to skins.
+* DTS-HD Master Audio DTS:X and IMAX Enhanced - detection and exposure to skins.
+* Detect Dual DV and HDR10+ content (BlueRay) - UI option to prefer HDR10+ in this scenario, the alternative HDR not being used is also exposed to skins.
+* Original HDR Source and in use / converted HDR both exposed to skins. 
+* Numerous other additional Video / Audio Metadata exposed to skins
+* AV change flag (with self 5 sec timer) - form skin OSD content flagging. 
+* Example skin to show usage and for those who like Estuary and want these extra details.
+
