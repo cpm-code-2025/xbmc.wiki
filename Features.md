@@ -12,7 +12,7 @@ Note: some of my work has been integrated into the CE mainline and therefore not
 * Expose DV Metadata including realtime L1 levels to skins for information / diagnostics - general understanding
 * Dolby Atmos detection (MAT TrueHD and EAC3) and expose to skins.
 * DTS-HD Master Audio DTS:X and IMAX Enhanced - detection and expose to skins.
-* Detect Dual DV and HDR10+ content (BlueRay) - UI option to prefer HDR10+ in this scenario, the alternative HDR not being used is also exposed to skins.
+* Detect Dual DV and HDR10+ content (Typically BluRay) - UI option to prefer HDR10+ in this scenario, the alternative HDR not being used is also exposed to skins.
 * Original HDR Source and in use / converted HDR both exposed to skins. 
 * Numerous other additional Video / Audio Metadata exposed to skins
 * AV change flag (with self 5 sec timer) - form skin OSD content flagging. 
