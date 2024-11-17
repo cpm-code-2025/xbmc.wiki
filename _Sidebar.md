@@ -5,4 +5,4 @@
 
 [home]: https://github.com/cpm-code/xbmc/wiki/cpm-build-of-CoreELEC
 [journey]: https://github.com/cpm-code/xbmc/wiki/Journey-and-purpose
-[features]: https://github.com/myproject/wiki/User-manual
+[features]: https://github.com/cpm-code/xbmc/wiki/Features
