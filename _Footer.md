@@ -1,1 +1,1 @@
-cpm-code build - CoreELEC (xbmc 21 Omega + AMlogic linux 4.9) 
+cpm-code build - CoreELEC (xbmc 21 Omega + Amlogic linux 4.9) 
