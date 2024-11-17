@@ -3,7 +3,7 @@ Note: some of my work has been integrated into the CE mainline - and not detaile
 * UI wrapper for colorimetry flag preference.
 * Enable Dolby VS10 Engine for DR upscale / downscale (Fully UI controlled) - mode in use exposed to skins.
 * SDR or DV (HDR) in Kodi menus (with UI controlled luminance tuning)
-* DV on demand for DV content and VS10, HDR10+ conversion etc.
+* DV on demand for DV content and VS10 upscale, HDR10+ to DV conversion etc.
 * Inject or override a DV VSVDB (With inbuilt UI for calculating values)
 * Player Led (HDR) send Player Led LLDV to display as HDR
 * Override HDR Static Metadata InfoFrame 
