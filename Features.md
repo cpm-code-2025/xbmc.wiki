@@ -1,4 +1,4 @@
-Note: some of my work has been integrated into the CE mainline - and not detailed here.
+Note: some of my work has been integrated into the CE mainline and therefore not detailed here.
 
 * UI wrapper for colorimetry flag preference.
 * Enable Dolby VS10 Engine for DR upscale / downscale (Fully UI controlled) - mode in use exposed to skins.
