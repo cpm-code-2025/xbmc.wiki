@@ -10,8 +10,8 @@ Note: some of my work has been integrated into the CE mainline and therefore not
 * HDR10+ detection and exposure to skins
 * HDR10+ dynamic conversion to DV P8.1 (based on quitevoid's work and additional conversion method from doppingkoala)
 * Expose DV Metadata including realtime L1 levels to skins for information / diagnostics - general understanding
-* Dolby Atmos detection (MAT TrueHD and EAC3) and exposure to skins.
-* DTS-HD Master Audio DTS:X and IMAX Enhanced - detection and exposure to skins.
+* Dolby Atmos detection (MAT TrueHD and EAC3) and expose to skins.
+* DTS-HD Master Audio DTS:X and IMAX Enhanced - detection and expose to skins.
 * Detect Dual DV and HDR10+ content (BlueRay) - UI option to prefer HDR10+ in this scenario, the alternative HDR not being used is also exposed to skins.
 * Original HDR Source and in use / converted HDR both exposed to skins. 
 * Numerous other additional Video / Audio Metadata exposed to skins
