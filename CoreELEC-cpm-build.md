@@ -1,1 +1,0 @@
-WIP - document the journey and features in my build based on the upstream CoreELEC.
