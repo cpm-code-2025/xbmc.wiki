@@ -1,4 +1,4 @@
-# My menu
+# Wiki
 * [Home][home]
 * [Journey and purpose][journey]
 * [Features][features]
