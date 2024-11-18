@@ -45,7 +45,7 @@ Dolby Vision Section
 * **-- Payload**
     > Specify your own 14 Byte v1 or v2 Dolby VSVDB payload.
 
-* **- HDR InfoFrame ** (_Available for Player Led (HDR)_)
+* **- HDR InfoFrame** (_Available for Player Led (HDR)_)
     > Override the HDR InfoFrame static metadata. (for special use case)
 
 * **-- Payload**
@@ -62,7 +62,7 @@ Dolby Vision Section
    * **disable/remove**
     > Remove the colorimetry value completely.
 
-* **-Preferred HDR for dual Dolby Vision and HDR10+ content**
+* **- Preferred HDR for dual Dolby Vision and HDR10+ content**
     > Where the content has both Dolby Vision and HDR10+ metadata, choose the preferred metadata to use.
    * **Dolby Vision**
    * **HDR10+**
