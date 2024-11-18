@@ -117,7 +117,7 @@ _Below settings are available if using Mode: On or On Demand_
    * **histogram-plus**
      > Modified histogram algorithm from doppingkoala: "Change is in the calculation of the avg_pq. Essentially convert the different values of the CDF from nits to PQ, and then approximate average pq from those converted points. Improves over the original method as, due to the nonlinearity of the nits to pq calculation, the average nits converted to pq does not equal the average pq."
 
-### -For SDR8
+### - For SDR8
   > Dolby Vision VS10 Engine scaling for SDR 8bit content
    * **off**
      > off (engine off - no scaling)
@@ -128,7 +128,7 @@ _Below settings are available if using Mode: On or On Demand_
    * **Dolby Vision**
      > upscale to Dolby Vision
 
-### -For SDR10
+### - For SDR10
   > Dolby Vision VS10 Engine scaling for SDR 10bit content
    * **off**
      > off (engine off - no scaling)
@@ -139,7 +139,7 @@ _Below settings are available if using Mode: On or On Demand_
    * **Dolby Vision**
      > upscale to Dolby Vision
 
-### -For HDR10
+### - For HDR10
   > Dolby Vision VS10 Engine scaling for HDR10 content
    * **off**
      > off (engine off - no scaling)
@@ -150,7 +150,7 @@ _Below settings are available if using Mode: On or On Demand_
    * **Dolby Vision**
      > upscale to Dolby Vision
 
-### -For Dolby Vision
+### - For Dolby Vision
   > Dolby Vision VS10 Engine scaling for Dolby Vision content
   > Note: no HDR10 option as was found to not work correctly (RPU ignored), use Player Led (HDR) for this use case instead.
    * **off**
@@ -158,7 +158,7 @@ _Below settings are available if using Mode: On or On Demand_
    * **SDR**
      > downscale to SDR
 
-### -Convert profile 7
+### - Convert profile 7
   > For Dolby Vision profile 7 content, optionally covert to profile 7 MEL or profile 8.1
    * **off**
      > no conversion play as original content (aka lossless)
