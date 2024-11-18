@@ -1,4 +1,4 @@
-Kodi Menu -> System -> CoreELEC
+Kodi -> Settings Cog -> System -> CoreELEC
 
 Dolby Vision Section
 
@@ -14,6 +14,12 @@ Dolby Vision Section
 
 * **- GUI max luminance in menus** (_Available if using Mode: On_)
     > Tune the maximum luminance of DV (or HDR if DV is set to Player Led (HDR)) in the Kodi menu
+
+
+***
+_From here, settings available if using Mode: On or On Demand_
+***
+
 
 * **Type**
    * **Display Led (DV-Std)** (_Available if display support DV-Std [in this case RGB 8bit Tunnel]_)
