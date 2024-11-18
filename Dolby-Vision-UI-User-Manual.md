@@ -27,20 +27,97 @@ Dolby Vision Section
 
 * **- Dolby VSVDB** (_Available in Mode:On or On Demand and not Type:VS10 Only_)
     > Inject a VSVDVB for the display or change the existing VSVDB of the display, the VSVDB value can be built with the following three parameters taking into consideration the Type chosen above, or you can directly specify a custom payload. Note: If specifying a custom payload then changing an of the parameters will overwrite it.
+
 * **-- Colour space**
     > Colour space of the display
    * **BT.709**
    * **DCI-P3**
    * **BT.2020**
+
 * **-- Minimum luminance**
     > PQ 12-bit value for minimum luminance of the display
    * **PQ 0 through PQ 620**
+
 * **-- Maximum luminance**
     > PQ 12-bit value for minimum luminance of the display
    * **PQ 2055 through PQ 4070**
+
 * **-- Payload**
     > Specify your own 14 Byte v1 or v2 Dolby VSVDB payload.
-   
 
+* **- HDR InfoFrame ** (_Available for Player Led (HDR)_)
+    > Override the HDR InfoFrame static metadata. (for special use case)
 
+* **-- Payload**
+    > Specify your 48 byte (12 double-word) HDR InfoFrame static metadata to use.
 
+* **- Colorimetry** (_Available for Display Led (DV-Std)_)
+    > Original AMLogic code for DV content set this to BT.2020nc
+    > For older displays like LG E8 BT.2020nc makes a visible difference, most notably in the red.
+    > For newer displays there is no difference across all values (value is appropriately ignored)
+   * **as per AMLogic**
+    > As set by AMLogic code (BT.709)
+   * **BT.2020nc**
+    > Set to BT.2020nc
+   * **disable/remove**
+    > Remove the colorimetry value completely.
+
+* **-Preferred HDR for dual Dolby Vision and HDR10+ content**
+    > Where the content has both Dolby Vision and HDR10+ metadata, choose the preferred metadata to use.
+   * **Dolby Vision**
+   * **HDR10+**
+
+* **- Dynamic HDR10+ to Dolby Vision profile 8.1 conversion** (_Available when preferred HDR is set to Dolby Vision) 
+
+* **-- Prefer conversion over original Dolby Vision**
+    > Where the content has dual Dolby Vision and HDR10+, convert the HDR10+ rather than use the Dolby Vision metadata.
+
+* **-- Peak Brightness Source**
+    > Algorithm used to calculate the peak brightness from the HDR10+ metadata, from quietvoid's dovi_tool
+   * **max-scl**
+   * **max-scl-luminance**
+   * **histogram**
+   * **histogram99**
+   * **histogram-plus**
+     > Modified histogram algorithm from doppingkoala
+
+* **-For SDR8**
+    > Dolby Vision VS10 Engine scaling for SDR 8bit content
+   * **off**
+     > off (engine off - no scaling)
+   * **SDR**
+     > may upscale to SDR 10bit. Needs scientific (at least controlled empirical) testing.
+   * **HDR10**
+     > upscale to HDR10
+   * **Dolby Vision**
+     > upscale to Dolby Vision
+
+* **-For SDR10**
+    > Dolby Vision VS10 Engine scaling for SDR 10bit content
+   * **off**
+     > off (engine off - no scaling)
+   * **SDR**
+     > probably no change. Needs scientific (at least controlled empirical) testing.
+   * **HDR10**
+     > upscale to HDR10
+   * **Dolby Vision**
+     > upscale to Dolby Vision
+
+* **-For HDR10**
+    > Dolby Vision VS10 Engine scaling for HDR10 content
+   * **off**
+     > off (engine off - no scaling)
+   * **SDR**
+     > downscale to SDR
+   * **HDR10**
+     > upscale to HDR10
+   * **Dolby Vision**
+     > upscale to Dolby Vision
+
+* **-For Dolby Vision**
+    > Dolby Vision VS10 Engine scaling for Dolby Vision content
+    > Note: no HDR10 option as was found to not work correctly (RPU ignored), use Player Led (HDR) for this use case instead.
+   * **off**
+     > off (no scaling - DV content plays as native DV)
+   * **SDR**
+     > downscale to SDR
