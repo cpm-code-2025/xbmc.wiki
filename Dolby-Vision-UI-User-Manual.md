@@ -5,8 +5,8 @@ Dolby Vision Section
 ### Mode
 
 * **On**  
-  > Kodi menu presented in DV from startup
-  > if playing no DV content and not using VS10 upscale, then DV will be turned off and content played as per content type.
+  > Kodi menu presented in DV from startup.
+  > If not playing DV content and not using VS10 upscale, then content will be played as per content type.
   
   > _Available if system supports DV_
 
