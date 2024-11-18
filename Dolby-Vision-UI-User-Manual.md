@@ -31,7 +31,7 @@ _Below settings are available if using Mode: On or On Demand_
 ### Type
 
 * **Display Led (DV-Std)** 
-  > Display Led DV - generally considered the best version DV processing split between box and display
+  > Display Led DV - generally considered the best quality, where processing is split between the box and the display.
 
   >_Available if display supports DV-Std (specifically DV RGB 8bit Tunnel)_
  
