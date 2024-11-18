@@ -4,26 +4,22 @@ Dolby Vision Section
 
 ### Mode
 
-* **On** 
-      
+* **On**  
   > Kodi menu presented in DV from startup
   > if playing no DV content and not using VS10 upscale, then DV will be turned off and content played as per content type.
   
   > _Available if system supports DV_
 
 * **On Demand** 
-
   > Kodi menu presented in SDR from startup
   > if playing DV content or using VS10 upscale, then DV turned on during playback.
      
   > _Available if system supports DV_
 
 * **Off**
-  
   > DV Engine completely off - usage falls back to normal CoreELEC without DV.
 
 ### - GUI max luminance in menus 
-
   > Tune the maximum luminance of DV (or HDR if DV is set to Player Led (HDR)) in the Kodi menu
 
   > _Available if using Mode: On_
@@ -33,20 +29,32 @@ _Below settings are available if using Mode: On or On Demand_
 ***
 
 ### Type
-   * **Display Led (DV-Std)** (_Available if display support DV-Std [in this case RGB 8bit Tunnel]_)
-     > Display Led DV - generally considered the best version DV processing split between box and display
-   * **Player Led (DV-LL)** (_Available if display supports DV-LL_)
-     > Player Led DV - DV processing all done on box
-   * **Player Led (HDR)** (_Available if display supports HDR PQ_)
-     > Player Led DV - DV processing all done on box, sent to display as HDR (Metadata change only actual pixel data is the same as DV-LL)
-   * **VS10 Only**
-     > Use with SDR display allows usage of VS10 to downscale to SDR 
 
-### - Dolby VSVDB (_Available in Mode:On or On Demand and not Type:VS10 Only_)
-    > Inject a VSVDVB for the display or change the existing VSVDB of the display, the VSVDB value can be built with the following three parameters taking into consideration the Type chosen above, or you can directly specify a custom payload. Note: If specifying a custom payload then changing an of the parameters will overwrite it.
+* **Display Led (DV-Std)** 
+  > Display Led DV - generally considered the best version DV processing split between box and display
+
+  >_Available if display supports DV-Std (specifically DV RGB 8bit Tunnel)_
+ 
+* **Player Led (DV-LL)** 
+  > Player Led DV - DV processing all done on box
+
+  > _Available if display supports DV-LL_
+
+* **Player Led (HDR)** 
+  > Player Led DV - DV processing all done on box, sent to display as HDR (Metadata change only, actual pixel data is the same as DV-LL)
+
+  > _Available if display supports HDR PQ_
+
+* **VS10 Only**
+  > Use with SDR displays, allows usage of VS10 to downscale to SDR 
+
+### - Dolby VSVDB 
+  > Inject a VSVDVB for the display or change the existing VSVDB of the display, the VSVDB value can be built with the following three parameters (also taking into consideration the Type chosen above), or you can directly specify a custom payload. Note: If specifying a custom payload then changing any of the parameters will overwrite it.
+
+  > _Available in Mode:On or On Demand, and not Type:VS10 Only_
 
 ### -- Colour space
-    > Colour space of the display
+  > Colour space of the display
    * **BT.709**
    * **DCI-P3**
    * **BT.2020**
