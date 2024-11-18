@@ -34,10 +34,12 @@ Dolby Vision Section
    * **BT.2020**
 * **-- Minimum luminance**
     > PQ 12-bit value for minimum luminance of the display
-   * **PQ 0 through PQ 620
+   * **PQ 0 through PQ 620**
 * **-- Maximum luminance**
     > PQ 12-bit value for minimum luminance of the display
-   * **PQ 2055 through PQ 4070
+   * **PQ 2055 through PQ 4070**
+* **-- Payload**
+    > Specify your own 14 Byte v1 or v2 Dolby VSVDB payload.
    
 
 
