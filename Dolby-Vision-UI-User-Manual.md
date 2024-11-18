@@ -26,7 +26,7 @@ Dolby Vision Section
      > Use with SDR display allows usage of VS10 to downscale to SDR 
 
 * **- Dolby VSVDB** (_Available in Mode:On or On Demand and not Type:VS10 Only_)
-    > Inject a VSVDVB for the display or change the existing VSVDB of the display
+    > Inject a VSVDVB for the display or change the existing VSVDB of the display, the VSVDB value can be built with the following three parameters taking into consideration the Type chosen above, or you can directly specify a custom payload. Note: If specifying a custom payload then changing an of the parameters will overwrite it.
 * **-- Colour space**
     > Colour space of the display
    * **BT.709**
