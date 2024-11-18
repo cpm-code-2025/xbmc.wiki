@@ -2,32 +2,37 @@ Kodi -> Settings Cog -> System -> CoreELEC
 
 Dolby Vision Section
 
-* ### Mode
-    * **On** 
-      > _Available if system supports DV_
+### Mode
 
-      > Kodi menu presented in DV from startup
-      > if playing no DV content and not using VS10 upscale, then DV will be turned off and content played as per content type
-    * **On Demand** 
-      > _Available if system supports DV_
+* **On** 
+      
+  > Kodi menu presented in DV from startup
+  > if playing no DV content and not using VS10 upscale, then DV will be turned off and content played as per content type.
+  
+  > _Available if system supports DV_
 
-      > Kodi menu presented in SDR from startup
-      > if playing DV content or using VS10 upscale, then DV turned on during playback
-    * **Off**
-      > DV Engine completely off - usage falls back to CE Kodi without DV
+* **On Demand** 
 
-* ### - GUI max luminance in menus 
-    > _Available if using Mode: On_
+  > Kodi menu presented in SDR from startup
+  > if playing DV content or using VS10 upscale, then DV turned on during playback.
+     
+  > _Available if system supports DV_
 
-    > Tune the maximum luminance of DV (or HDR if DV is set to Player Led (HDR)) in the Kodi menu
+* **Off**
+  
+  > DV Engine completely off - usage falls back to normal CoreELEC without DV.
 
+### - GUI max luminance in menus 
+
+  > Tune the maximum luminance of DV (or HDR if DV is set to Player Led (HDR)) in the Kodi menu
+
+  > _Available if using Mode: On_
 
 ***
-_From here, settings available if using Mode: On or On Demand_
+_Below settings are available if using Mode: On or On Demand_
 ***
 
-
-* ### Type
+### Type
    * **Display Led (DV-Std)** (_Available if display support DV-Std [in this case RGB 8bit Tunnel]_)
      > Display Led DV - generally considered the best version DV processing split between box and display
    * **Player Led (DV-LL)** (_Available if display supports DV-LL_)
@@ -37,33 +42,33 @@ _From here, settings available if using Mode: On or On Demand_
    * **VS10 Only**
      > Use with SDR display allows usage of VS10 to downscale to SDR 
 
-* ### - Dolby VSVDB (_Available in Mode:On or On Demand and not Type:VS10 Only_)
+### - Dolby VSVDB (_Available in Mode:On or On Demand and not Type:VS10 Only_)
     > Inject a VSVDVB for the display or change the existing VSVDB of the display, the VSVDB value can be built with the following three parameters taking into consideration the Type chosen above, or you can directly specify a custom payload. Note: If specifying a custom payload then changing an of the parameters will overwrite it.
 
-* ### -- Colour space
+### -- Colour space
     > Colour space of the display
    * **BT.709**
    * **DCI-P3**
    * **BT.2020**
 
-* ### -- Minimum luminance
+### -- Minimum luminance
     > PQ 12-bit value for minimum luminance of the display
    * **PQ 0 through PQ 620**
 
-* ### -- Maximum luminance
+### -- Maximum luminance
     > PQ 12-bit value for minimum luminance of the display
    * **PQ 2055 through PQ 4070**
 
-* ### -- Payload
+### -- Payload
     > Specify your own 14 Byte v1 or v2 Dolby VSVDB payload.
 
-* ### - HDR InfoFrame (_Available for Player Led (HDR)_)
+### - HDR InfoFrame (_Available for Player Led (HDR)_)
     > Override the HDR InfoFrame static metadata. (for special use case)
 
-* ### -- Payload
+### -- Payload
     > Specify your 48 byte (12 double-word) HDR InfoFrame static metadata to use.
 
-* ### - Colorimetry (_Available for Display Led (DV-Std)_)
+### - Colorimetry (_Available for Display Led (DV-Std)_)
     > Original AMLogic code for DV content set this to BT.2020nc
     > For older displays like LG E8 BT.2020nc makes a visible difference, most notably in the red.
     > For newer displays there is no difference across all values (value is appropriately ignored)
@@ -74,17 +79,17 @@ _From here, settings available if using Mode: On or On Demand_
    * **disable/remove**
     > Remove the colorimetry value completely.
 
-* ### - Preferred HDR for dual Dolby Vision and HDR10+ content
+### - Preferred HDR for dual Dolby Vision and HDR10+ content
     > Where the content has both Dolby Vision and HDR10+ metadata, choose the preferred metadata to use.
    * **Dolby Vision**
    * **HDR10+**
 
-* ### - Dynamic HDR10+ to Dolby Vision profile 8.1 conversion (_Available when preferred HDR is set to Dolby Vision) 
+### - Dynamic HDR10+ to Dolby Vision profile 8.1 conversion (_Available when preferred HDR is set to Dolby Vision) 
 
-* ### -- Prefer conversion over original Dolby Vision
+### -- Prefer conversion over original Dolby Vision
     > Where the content has dual Dolby Vision and HDR10+, convert the HDR10+ rather than use the Dolby Vision metadata.
 
-* ### -- Peak Brightness Source
+### -- Peak Brightness Source
     > Algorithm used to calculate the peak brightness from the HDR10+ metadata, from quietvoid's dovi_tool
    * **max-scl**
    * **max-scl-luminance**
@@ -93,7 +98,7 @@ _From here, settings available if using Mode: On or On Demand_
    * **histogram-plus**
      > Modified histogram algorithm from doppingkoala
 
-* ### -For SDR8
+### -For SDR8
     > Dolby Vision VS10 Engine scaling for SDR 8bit content
    * **off**
      > off (engine off - no scaling)
@@ -104,7 +109,7 @@ _From here, settings available if using Mode: On or On Demand_
    * **Dolby Vision**
      > upscale to Dolby Vision
 
-* ### -For SDR10
+### -For SDR10
     > Dolby Vision VS10 Engine scaling for SDR 10bit content
    * **off**
      > off (engine off - no scaling)
@@ -115,7 +120,7 @@ _From here, settings available if using Mode: On or On Demand_
    * **Dolby Vision**
      > upscale to Dolby Vision
 
-* ### -For HDR10
+### -For HDR10
     > Dolby Vision VS10 Engine scaling for HDR10 content
    * **off**
      > off (engine off - no scaling)
@@ -126,10 +131,20 @@ _From here, settings available if using Mode: On or On Demand_
    * **Dolby Vision**
      > upscale to Dolby Vision
 
-* ### -For Dolby Vision
+### -For Dolby Vision
     > Dolby Vision VS10 Engine scaling for Dolby Vision content
     > Note: no HDR10 option as was found to not work correctly (RPU ignored), use Player Led (HDR) for this use case instead.
    * **off**
      > off (no scaling - DV content plays as native DV)
    * **SDR**
      > downscale to SDR
+
+### -Convert profile 7
+    > For Dolby Vision profile 7 content, optionally covert to profile 7 MEL or profile 8.1
+   * **off**
+     > no conversion play as original content (aka lossless)
+   * **to MEL**
+     > convert to profile 7 MEL
+   * **to 8.1**
+     > convert to profile 8.1
+
