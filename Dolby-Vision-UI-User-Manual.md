@@ -1,4 +1,4 @@
-Kodi Menu -> System -> Settings -> CoreELEC
+Kodi Menu -> System -> CoreELEC
 
 Dolby Vision Section
 
