@@ -3,16 +3,22 @@ Kodi -> Settings Cog -> System -> CoreELEC
 Dolby Vision Section
 
 * ### Mode
-    * **On** (_Available if system supports DV_)
+    * **On** 
+      > _Available if system supports DV_
+
       > Kodi menu presented in DV from startup
       > if playing no DV content and not using VS10 upscale, then DV will be turned off and content played as per content type
-    * **On Demand** (_Available if system supports DV_)
+    * **On Demand** 
+      > _Available if system supports DV_
+
       > Kodi menu presented in SDR from startup
       > if playing DV content or using VS10 upscale, then DV turned on during playback
     * **Off**
       > DV Engine completely off - usage falls back to CE Kodi without DV
 
-* ### - GUI max luminance in menus (_Available if using Mode: On_)
+* ### - GUI max luminance in menus 
+    > _Available if using Mode: On_
+
     > Tune the maximum luminance of DV (or HDR if DV is set to Player Led (HDR)) in the Kodi menu
 
 
