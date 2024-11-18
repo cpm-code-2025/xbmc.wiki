@@ -106,18 +106,6 @@ _Below settings are available if using Mode: On or On Demand_
 
 ### -- Peak Brightness Source
   > Algorithm used to calculate the peak brightness from the HDR10+ metadata, from quietvoid's dovi_tool
-
-
-    /// The max value from the histogram measurements
-    Histogram,
-    /// The last percentile in the histogram, usually 99.98% brightness percentile
-    Histogram99,
-    /// 
-    MaxScl,
-    /// The luminance calculated from the `maxscl` components
-    /// Assumed BT.2020 primaries
-    MaxSclLuminance,
-
    * **max-scl**
     > The max value in `maxscl`
    * **max-scl-luminance**
@@ -127,7 +115,7 @@ _Below settings are available if using Mode: On or On Demand_
    * **histogram99**
     > The last percentile in the histogram, usually 99.98% brightness percentile
    * **histogram-plus**
-     > Modified histogram algorithm from doppingkoale: Change is in the calculation of the avg_pq. Essentially convert the different values of the CDF from nits to PQ, and then approximate average pq from those converted points. Improves over the original method as, due to the nonlinearity of the nits to pq calculation, the average nits converted to pq does not equal the average pq.
+    > Modified histogram algorithm from doppingkoala: "Change is in the calculation of the avg_pq. Essentially convert the different values of the CDF from nits to PQ, and then approximate average pq from those converted points. Improves over the original method as, due to the nonlinearity of the nits to pq calculation, the average nits converted to pq does not equal the average pq."
 
 ### -For SDR8
   > Dolby Vision VS10 Engine scaling for SDR 8bit content
