@@ -81,9 +81,9 @@ _Below settings are available if using Mode: On or On Demand_
   > Specify your 48 byte (12 double-word) HDR InfoFrame static metadata to use.
 
 ### - Colorimetry 
-  > Original AMLogic code for DV content set this to BT.2020nc
-  > For older displays like LG E8 BT.2020nc makes a visible difference, most notably in the red.
-  > For newer displays there is no difference across all values (value is appropriately ignored)
+  > The original AMLogic code when playing DV content set the colorimetry to BT.2020nc.
+  > For older displays like the LG E8 BT.2020nc makes a visible difference, most notably in the deeper end of the red spectrum.
+  > For newer displays it has been noted there is no visible difference across all values (value is correctly ignored).
 
   >_Available for Display Led (DV-Std)_
    * **as per AMLogic**
