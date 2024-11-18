@@ -12,7 +12,7 @@ Dolby Vision Section
     * **Off**
         * DV Engine completely off - usage falls back to CE Kodi without DV
 
-* **GUI max luminance in menus** (_Available if using Mode: On_)
+* **- GUI max luminance in menus** (_Available if using Mode: On_)
     * Tune the maximum luminance of DV (or HDR if DV is set to Player Led (HDR)) in the Kodi menu
 
 * **Type**
@@ -24,5 +24,5 @@ Dolby Vision Section
         * Player Led DV - DV processing all done on box, sent to display as HDR (Metadata change only actual pixel data is the same as DV-LL)
    * **VS10 Only**
 
-* Dolby VSVDB (_Available in Mode:On or On Demand and not Type:VS10 Only_)
+*  **- Dolby VSVDB** (_Available in Mode:On or On Demand and not Type:VS10 Only_)
 
