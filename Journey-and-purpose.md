@@ -20,7 +20,7 @@ VS10 Engine (dynamic on and off from OSD / keyboard control etc.)
  - estimate 2-6 days (depends what issues happen)
 
 Audio Sync issues (minor out of sync on skipping)
- - CE Team looking currently
+ - CE Team (Portisch) actively looking as @ Nov 2024 for a solution.
 
 Certain DV tracks causing the OSD display to be completely black.
  - Can workaround some with a v2 VSVDB, but other cannot - extremely limited and not a show-stopper.
