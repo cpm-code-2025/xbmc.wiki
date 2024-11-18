@@ -5,14 +5,14 @@ Dolby Vision Section
 ### Mode
 
 * **On**  
-  > Kodi menu presented in DV from startup.
-  > If not playing DV content and not using VS10 upscale, then content will be played as per content type.
+  > Kodi menu presented in DV (or HDR if Type is set to Player Led (HDR)) from startup.
+  > If not playing DV content and not using VS10 scaling, then content will be played as per content type.
   
   > _Available if system supports DV_
 
 * **On Demand** 
-  > Kodi menu presented in SDR from startup
-  > if playing DV content or using VS10 upscale, then DV turned on during playback.
+  > Kodi menu presented in SDR from startup.
+  > If playing DV content or using VS10 scaling, then DV Engine is used for playback.
      
   > _Available if system supports DV_
 
@@ -20,7 +20,7 @@ Dolby Vision Section
   > DV Engine completely off - usage falls back to normal CoreELEC without DV.
 
 ### - GUI max luminance in menus 
-  > Tune the maximum luminance of DV (or HDR if DV is set to Player Led (HDR)) in the Kodi menu
+  > Tune the maximum luminance of DV (or HDR if Type is set to Player Led (HDR)) in the Kodi menu
 
   > _Available if using Mode: On_
 
