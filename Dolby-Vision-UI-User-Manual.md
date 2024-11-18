@@ -20,7 +20,7 @@ Dolby Vision Section
   > DV Engine completely off - usage falls back to normal CoreELEC without DV.
 
 ### - GUI max luminance in menus 
-  > Tune the maximum luminance of DV (or HDR if Type is set to Player Led (HDR)) in the Kodi menu
+  > Set the preferred maximum luminance (brightness) of the Kodi menus.
 
   > _Available if using Mode: On_
 
