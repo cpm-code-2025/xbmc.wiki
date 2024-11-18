@@ -1,1 +1,28 @@
-WIP - document the journey and overall purpose
+WIP - document the journey and overall purpose.
+
+***
+
+As of Nov 2024 exactly one year after pickup up a NAS (to house by BluRay collection) and trying to get a solution for DV playback it feels like arrived at a suitable solution and stopping development for now (barring literal show stoppers)
+
+***
+
+Wishlist / Known issues:
+
+Kodi HDR content Subtitle/Menu luminance control 
+ - remove existing logic, need to apply on a per control basis, not across the whole OSD
+ - Menus etc. can stay low
+ - Subtitles should follow intent
+   - Reverse RPU adjust in Display Led?
+ - estimate 3-6 weeks
+
+VS10 Engine (dynamic on and off from OSD / keyboard control etc.) 
+ - may have issue with stability.
+ - estimate 2-6 days (depends what issues happen)
+
+Audio Sync issues (minor out of sync on skipping)
+ - CE Team looking currently
+
+Certain DV tracks causing the OSD display to be completely black.
+ - Can workaround some with a v2 VSVDB, but other cannot - extremely limited and not a show-stopper.
+ - This issue has come and gone so feels like timing based, so likely not fixable unless lucky.
+
