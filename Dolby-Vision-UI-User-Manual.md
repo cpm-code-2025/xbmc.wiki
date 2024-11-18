@@ -6,13 +6,13 @@ Dolby Vision Section
 
 * **On**  
   > Kodi menu presented in DV (or HDR if Type is set to Player Led (HDR)) from startup.
-  > If not playing DV content and not using VS10 scaling, then content will be played as per content type.
+  > If not playing DV content, HDR10+ converted to DV, and not using VS10 scaling - then content will be played as per content type.
   
   > _Available if system supports DV_
 
 * **On Demand** 
   > Kodi menu presented in SDR from startup.
-  > If playing DV content or using VS10 scaling, then DV Engine is used for playback.
+  > If playing DV content, HDR10+ converted to DV or using VS10 scaling - then DV Engine is used for playback.
      
   > _Available if system supports DV_
 
