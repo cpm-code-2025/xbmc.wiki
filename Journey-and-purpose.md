@@ -2,7 +2,7 @@ WIP - document the journey and overall purpose.
 
 ***
 
-As of Nov 2024 exactly one year after picking up up a NAS (to house by BluRay collection) and trying to get a solution for DV playback it feels like I have arrived at a workable suitable solution and therefore stopping development for now (barring literal show stoppers)
+As of Nov 2024 exactly one year after picking up up a NAS (to house by BluRay collection) and trying to get a solution for DV playback it feels like I have arrived at a workable suitable solution and therefore stopping feature development.
 
 ***
 
