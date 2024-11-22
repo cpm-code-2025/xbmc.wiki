@@ -29,6 +29,6 @@ Certain DV tracks causing the OSD display to be completely black.
 Expose Data to Skins as Strings, when some are better being Bool or Integer (or maybe both)
  - estimate 1 day
 
-Refactor to bypass process info layer and directly write to Data Core Cache (one less lock) and write, read is typically already from Data Core Cache
- - estimate 1 day
+~~Refactor to bypass process info layer and directly write to Data Core Cache (one less lock) and write, read is typically already from Data Core Cache~~ (complete will be in next release)
+ - ~~estimate 1 day~~
 
