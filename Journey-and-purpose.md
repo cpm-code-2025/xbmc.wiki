@@ -15,9 +15,9 @@ Kodi HDR content Subtitle/Menu luminance control
    - Reverse RPU adjust in Display Led?
  - estimate 3-6 weeks
 
-VS10 Engine (dynamic on and off from OSD / keyboard control etc.) 
- - may have issue with stability.
- - estimate 2-6 days (depends what issues happen)
+~~VS10 Engine (dynamic on and off from OSD / keyboard control etc.)~~ (WIP will be in next release)
+ - ~~may have issue with stability.~~
+ - ~~estimate 2-6 days (depends what issues happen)~~
 
 Audio Sync issues (minor out of sync on skipping)
  - CE Team (Portisch) actively looking as @ Nov 2024 for a solution.
