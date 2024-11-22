@@ -15,7 +15,7 @@ Kodi HDR content Subtitle/Menu luminance control
    - Reverse RPU adjust in Display Led?
  - estimate 3-6 weeks
 
-~~VS10 Engine (dynamic on and off from OSD / keyboard control etc.)~~ (complete will be in next release)
+~~VS10 Engine (dynamic on and off from OSD / keyboard control etc.)~~ (**complete will be in next release**)
  - ~~may have issue with stability.~~
  - ~~estimate 2-6 days (depends what issues happen)~~
 
@@ -29,6 +29,6 @@ Certain DV tracks causing the OSD display to be completely black.
 Expose Data to Skins as Strings, when some are better being Bool or Integer (or maybe both)
  - estimate 1 day
 
-~~Refactor to bypass process info layer and directly write to Data Core Cache (one less lock) and write, read is typically already from Data Core Cache~~ (complete will be in next release)
+~~Refactor to bypass process info layer and directly write to Data Core Cache (one less lock) and write, read is typically already from Data Core Cache~~ (**complete will be in next release**)
  - ~~estimate 1 day~~
 
