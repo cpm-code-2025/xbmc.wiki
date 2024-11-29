@@ -149,8 +149,19 @@ _Below settings are available if using Mode: On or On Demand_
      > off (engine off - no scaling)
    * **SDR**
      > downscale to SDR
-   * **HDR10**
-     > upscale to HDR10
+   * **Dolby Vision**
+     > upscale to Dolby Vision
+
+### - For HDR10+
+  > Dolby Vision VS10 Engine scaling for HDR10+ content.
+  > In this case the HDR10+ metadata is discarded and only the base HDR10 is used.
+
+  >  _Available only when **not** enabling Dynamic HDR10+ to Dolby Vision profile 8.1 conversion (that is the better approach) _
+
+   * **off**
+     > off (engine off - no scaling)
+   * **SDR**
+     > downscale to SDR
    * **Dolby Vision**
      > upscale to Dolby Vision
 
