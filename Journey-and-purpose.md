@@ -19,8 +19,10 @@ Kodi HDR content Subtitle/Menu luminance control
  - ~~may have issue with stability.~~
  - ~~estimate 2-6 days (depends what issues happen)~~
 
-Audio Sync issues (minor out of sync on skipping)
- - CE Team (Portisch) actively looking as @ Nov 2024 for a solution.
+Audio Sync issues (minor out of sync on start or skipping for pass-through audio)
+ - ~~CE Team (Portisch) actively looking as @ Nov 2024 for a solution.~~
+ - From forum posts CE Team not looking to make a dynamic solution, so testing my own dynamic solution to AV Sync with pass-through (not seeing issues in general with non-pass-through), maybe release yet again - after saying not releasing much lol, if soak testing goes well.
+ - estimate 1-2 days (depends what issues happen)
 
 Certain DV tracks causing the OSD display to be completely black.
  - Can workaround some with a v2 VSVDB, but other cannot - extremely limited and not a show-stopper.
