@@ -50,7 +50,7 @@ _Below settings are available if using Mode: On or On Demand_
   > Use with SDR displays, allows usage of VS10 to downscale to SDR 
 
 ### - Dolby VSVDB 
-  > Inject a VSVDVB for the display or change the existing VSVDB of the display, the VSVDB value can be built with the following three parameters (also taking into consideration the Type chosen above), or you can directly specify a custom payload. Note: If specifying a custom payload then changing any of the parameters will overwrite it.
+  > (In most cases you will not need to use this) Inject a VSVDVB for the display or change the existing VSVDB of the display, the VSVDB value can be built with the following three parameters (also taking into consideration the Type chosen above), or you can directly specify a custom payload. Note: If specifying a custom payload then changing any of the parameters will overwrite it.
   > When using Type: Player Led (HDR) where the display does not provide its own VSVDB this is required.
 
   > _Available in Mode:On or On Demand, and not Type:VS10 Only_
@@ -73,7 +73,7 @@ _Below settings are available if using Mode: On or On Demand_
   > Specify your own 14 Byte v1 or v2 Dolby VSVDB payload.
 
 ### - HDR InfoFrame 
-  > Override the HDR InfoFrame static metadata. (for atypical use case)
+  > (In most cases you will not need to use this) Override the HDR InfoFrame static metadata, for specialist use case.
 
   > _Available for Player Led (HDR)_
 
