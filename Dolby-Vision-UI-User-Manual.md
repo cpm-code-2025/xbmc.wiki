@@ -106,7 +106,7 @@ _Below settings are available if using Mode: On or On Demand_
   > _Available when preferred HDR is set to Dolby Vision_
 
 ### -- Prefer conversion over original Dolby Vision
-  > Where the content has dual Dolby Vision and HDR10+, convert the HDR10+ rather than use the Dolby Vision metadata.
+  > Where the content has dual Dolby Vision and HDR10+ metadata, convert the HDR10+ metadata rather than use the Dolby Vision metadata.
 
 ### -- Peak Brightness Source
   > Algorithm used to calculate the peak brightness from the HDR10+ metadata, from quietvoid's dovi_tool
