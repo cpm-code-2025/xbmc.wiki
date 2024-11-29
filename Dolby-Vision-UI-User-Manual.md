@@ -167,6 +167,18 @@ _Below settings are available if using Mode: On or On Demand_
    * **Dolby Vision**
      > upscale to Dolby Vision
 
+### - For HLG HDR
+  > Dolby Vision VS10 Engine scaling for HLG HDR content.
+  
+  > Current evidence suggests this mode does not work correctly and the VS10 Engine see the content as SDR, it is advised to leave this setting **off **if your display support HLG HDR natively.
+  
+   * **off**
+     > off (engine off - no scaling)
+   * **SDR**
+     > downscale to SDR
+   * **Dolby Vision**
+     > upscale to Dolby Vision
+
 ### - For Dolby Vision
   > Dolby Vision VS10 Engine scaling for Dolby Vision content
   > Note: no HDR10 option as was found to not work correctly (RPU ignored), use Player Led (HDR) for this use case instead.
