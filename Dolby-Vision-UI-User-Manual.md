@@ -171,7 +171,7 @@ _Below settings are available if using Mode: On or On Demand_
 ### - For HLG HDR
   > Dolby Vision VS10 Engine scaling for HLG HDR content.
   
-  > Current evidence suggests this mode does not work correctly and the VS10 Engine see the content as SDR, it is advised to leave this setting **off **if your display support HLG HDR natively.
+  > Current evidence suggests this mode does not work correctly and the VS10 Engine see the content as SDR, it is advised to leave this setting **off** if your display supports HLG HDR natively.
   
    * **off**
      > off (engine off - no scaling)
