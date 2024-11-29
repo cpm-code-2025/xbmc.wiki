@@ -158,7 +158,8 @@ _Below settings are available if using Mode: On or On Demand_
   
   > You should set to off when using a native HDR10+ display, to allow it to convert the HDR10+ metadata.
 
-  >  _Available only when **not** enabling Dynamic HDR10+ to Dolby Vision profile 8.1 conversion (that is the better approach)_
+  >  _Available only when **not** enabling Dynamic HDR10+ to Dolby Vision profile 8.1 conversion (that is the better approach to convert to Dolby Vision 
+ utilizing the HDR10+ metadata)_
 
    * **off**
      > off (engine off - no scaling)
@@ -176,12 +177,14 @@ _Below settings are available if using Mode: On or On Demand_
      > off (engine off - no scaling)
    * **SDR**
      > downscale to SDR
+   * **HDR10**
+     > upscale to HDR10
    * **Dolby Vision**
      > upscale to Dolby Vision
 
 ### - For Dolby Vision
   > Dolby Vision VS10 Engine scaling for Dolby Vision content
-  > Note: no HDR10 option as was found to not work correctly (RPU ignored), use Player Led (HDR) for this use case instead.
+  > Note: no HDR10 option as was found to not work correctly (the RPU metadata is ignored), use **Player Led (HDR)** for this use case instead.
    * **off**
      > off (no scaling - DV content plays as native DV)
    * **SDR**
