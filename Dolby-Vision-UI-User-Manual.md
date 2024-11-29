@@ -42,7 +42,7 @@ _Below settings are available if using Mode: On or On Demand_
 
 * **Player Led (HDR)** 
   > Player Led DV - DV processing all done on box, sent to display as HDR (Metadata change only, actual pixel data is the same as DV-LL).
-  > Note: HDR InfoFrame Static Metadata is all sent as PQ0 in this case, unless overriding using the HDR InfoFrame setting.
+  > Note: HDR InfoFrame Static Metadata is all sent as PQ0 in this case, unless overriding using the **HDR InfoFrame** setting (see below).
 
   > _Available if display supports HDR PQ_
 
