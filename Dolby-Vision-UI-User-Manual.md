@@ -156,7 +156,7 @@ _Below settings are available if using Mode: On or On Demand_
   > Dolby Vision VS10 Engine scaling for HDR10+ content.
   > In this case the HDR10+ metadata is discarded and only the base HDR10 is used.
   
-  > You should set to off when using a native HDR10+ display, to allow it to convert the HDR10+ metadata.
+  > Set to **off** when using a native HDR10+ display.
 
   >  _Available only when **not** enabling Dynamic HDR10+ to Dolby Vision profile 8.1 conversion (that is the better approach to convert to Dolby Vision 
  utilizing the HDR10+ metadata)_
