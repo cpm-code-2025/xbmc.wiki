@@ -24,7 +24,7 @@ Audio Sync issues (minor out of sync on start or skipping for pass-through audio
  - From forum posts CE Team not looking to make a dynamic solution, so testing my own dynamic solution to AV Sync with pass-through (not seeing issues in general with non-pass-through), maybe release yet again - after saying not releasing much lol, if soak testing goes well.
  - estimate 1-2 days (depends what issues happen)
 
-~~Alignment of DV-Metadata to Frame~~ (**complete - code checked in, working well**)
+~~Alignment of DV-Metadata to Frame~~ (**complete - code checked in, working well exact frame match now**)
  - ~~Reasonable alignment currently, after looking at the RenderManager for AV sync stuff - maybe can get close from the presenting pts?~~
  - ~~estimate 1 day~~
 
