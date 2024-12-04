@@ -24,9 +24,9 @@ Audio Sync issues (minor out of sync on start or skipping for pass-through audio
  - From forum posts CE Team not looking to make a dynamic solution, so testing my own dynamic solution to AV Sync with pass-through (not seeing issues in general with non-pass-through), maybe release yet again - after saying not releasing much lol, if soak testing goes well.
  - estimate 1-2 days (depends what issues happen)
 
-Alignment of DV-Metadata to Frame 
- - Reasonable alignment currently, after looking at the RenderManager for AV sync stuff - maybe can get close from the presenting pts?
- - estimate 1 day
+~~Alignment of DV-Metadata to Frame~~ (**complete - code checked in**)
+ - ~~Reasonable alignment currently, after looking at the RenderManager for AV sync stuff - maybe can get close from the presenting pts?~~
+ - ~~estimate 1 day~~
 
 Certain DV tracks causing the OSD display to be completely black.
  - Can workaround some with a v2 VSVDB, but other cannot - extremely limited and not a show-stopper.
