@@ -21,7 +21,7 @@ Kodi HDR content Subtitle/Menu luminance control
 
 Audio Sync issues (minor out of sync on start or skipping - target solution for pass-through audio)
  - ~~CE Team (Portisch) actively looking as @ Nov 2024 for a solution.~~
- - From forum posts CE Team not looking to make a dynamic solution, so testing my own dynamic solution to AV Sync with pass-through (not seeing issues in general with non-pass-through), _ maybe release yet again - after saying not releasing much lol, if soak testing goes well_.
+ - From forum posts CE Team not looking to make a dynamic solution, so testing my own dynamic solution to AV Sync with pass-through (not seeing issues in general with non-pass-through), _maybe release yet again - after saying not releasing much lol, if soak testing goes well_.
  - Approach of working out a average (steady-state) pts delay between video and audio looks to work well enough for pass-through
  - Fixing a delay of 1 frame for non-pass-through and where do not have the audio and video pts.
  - This covers most scenarios of me - maybe add in ability for the per type offset handling at a later stage, and allow to choose the approach.
