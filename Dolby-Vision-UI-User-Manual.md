@@ -184,7 +184,7 @@ _Below settings are available if using Mode: On or On Demand_
 
 ### - For Dolby Vision
   > Dolby Vision VS10 Engine scaling for Dolby Vision content
-  > Note: no HDR10 option as was found to not work correctly (the RPU metadata is ignored), use **Player Led (HDR)** for this use case instead.
+  > Note: There is no HDR10 option as was found to not work correctly (the RPU metadata is ignored), use **Player Led (HDR)** for this use case instead.
    * **off**
      > off (no scaling - DV content plays as native DV)
    * **SDR**
