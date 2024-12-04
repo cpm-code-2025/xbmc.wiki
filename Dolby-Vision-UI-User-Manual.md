@@ -38,7 +38,7 @@ _Below settings are available if using Mode: On or On Demand_
 * **Player Led (DV-LL)** 
   > Player Led DV - DV processing all done on box
 
-  > _Available if display supports DV-LL_
+  > _Available if display supports DV-LL (specifically DV YCbCr 422 12bit)_
 
 * **Player Led (HDR)** 
   > Player Led DV - DV processing all done on box, sent to display as HDR (Metadata change only, actual pixel data is the same as DV-LL).
@@ -47,7 +47,7 @@ _Below settings are available if using Mode: On or On Demand_
   > _Available if display supports HDR PQ_
 
 * **VS10 Only**
-  > Use with SDR displays, allows usage of VS10 to downscale to SDR 
+  > Use with SDR displays, allows usage of VS10 to downscale to SDR. 
 
 ### - Dolby VSVDB 
   > In normal cases you will not need to use this.
@@ -58,17 +58,17 @@ _Below settings are available if using Mode: On or On Demand_
   > _Available in Mode:On or On Demand, and not Type:VS10 Only_
 
 ### -- Colour space
-  > Colour space of the display
+  > Colour space of the display.
    * **BT.709**
-   * **DCI-P3**
    * **BT.2020**
+   * **DCI-P3**
 
 ### -- Minimum luminance
-  > PQ 12-bit value for minimum luminance of the display
+  > PQ 12-bit value for minimum luminance of the display.
    * **PQ 0 through PQ 620**
 
 ### -- Maximum luminance
-  > PQ 12-bit value for minimum luminance of the display
+  > PQ 12-bit value for maximum luminance of the display.
    * **PQ 2055 through PQ 4070**
 
 ### -- Payload
@@ -102,22 +102,22 @@ _Below settings are available if using Mode: On or On Demand_
    * **Dolby Vision**
    * **HDR10+**
 
-### - Dynamic HDR10+ to Dolby Vision profile 8.1 conversion 
+### - Dynamic HDR10+ to Dolby Vision profile 8.1 conversion
   > _Available when preferred HDR is set to Dolby Vision_
 
 ### -- Prefer conversion over original Dolby Vision
   > Where the content has dual Dolby Vision and HDR10+ metadata, convert the HDR10+ metadata rather than use the Dolby Vision metadata.
 
 ### -- Peak Brightness Source
-  > Algorithm used to calculate the peak brightness from the HDR10+ metadata, from quietvoid's dovi_tool
+  > Algorithm used to calculate the peak brightness from the HDR10+ metadata, from quietvoid's dovi_tool.
    * **max-scl**
-     > The max value in `maxscl`
+     > The max value in `maxscl`.
    * **max-scl-luminance**
      > The luminance calculated from the `maxscl` components, assumed BT.2020 primaries is use.
    * **histogram**
-     > The max value from the histogram measurements
+     > The max value from the histogram measurements.
    * **histogram99**
-     > The last percentile in the histogram, usually 99.98% brightness percentile
+     > The last percentile in the histogram, usually 99.98% brightness percentile.
    * **histogram-plus**
      > Modified histogram algorithm from doppingkoala: "Change is in the calculation of the avg_pq. Essentially convert the different values of the CDF from nits to PQ, and then approximate average pq from those converted points. Improves over the original method as, due to the nonlinearity of the nits to pq calculation, the average nits converted to pq does not equal the average pq."
 
