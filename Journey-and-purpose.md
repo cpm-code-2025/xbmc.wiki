@@ -37,7 +37,7 @@ As of Nov 2024 exactly one year after picking up up a NAS (to house my Blu-ray c
 
 ### ~~Alignment of DV-Metadata to Frame~~
 
-(**complete - pre-release A12, working well exact frame match now**)
+(**complete - pre-release A12**)
 
  - ~~Reasonable alignment currently, after looking at the RenderManager for AV sync stuff - maybe can get close from the presenting pts?~~
  - ~~estimate 1 day~~
