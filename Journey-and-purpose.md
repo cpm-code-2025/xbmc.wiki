@@ -39,7 +39,7 @@ As of Nov 2024 exactly one year after picking up up a NAS (to house my Blu-ray c
 
 (**complete - pre-release A12**)
 
- - ~~Reasonable alignment currently, after looking at the RenderManager for AV sync stuff - maybe can get close from the presenting pts?~~
+ - ~~Reasonable alignment currently, after looking at the RenderManager for AV sync stuff - maybe can get closer from the presenting pts?~~
  - ~~estimate 1 day~~
 
 ### ~~VS10 Engine (dynamic on and off from OSD / keyboard control etc.)~~
