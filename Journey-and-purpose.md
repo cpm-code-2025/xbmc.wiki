@@ -44,10 +44,12 @@ As of Nov 2024 exactly one year after picking up up a NAS (to house my Blu-ray c
 
 ### ~~VS10 Engine (dynamic on and off from OSD / keyboard control etc.)~~
 
-(**complete - released in A11**)
+(**complete - release A11**)
 
  - ~~may have issue with stability.~~
  - ~~estimate 2-6 days (depends what issues happen)~~
 
-### ~~Refactor to bypass process info layer and directly write to Data Core Cache (one less lock) and write, read is typically already from Data Core Cache~~ (**complete - released in A11**)
+### ~~Refactor to bypass process info layer and directly write to Data Core Cache (one less lock) and write, read is typically already from Data Core Cache~~
+
+(**complete - release A11**)
  - ~~estimate 1 day~~
